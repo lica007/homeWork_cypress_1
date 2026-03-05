@@ -1,0 +1,25 @@
+{
+  "name": "homework_cypress_1",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Anastasia Borodina",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "desktop": "cypress run --config-file cypress.config.js",
+    "desktop-headed-chrome": "cypress run --config-file cypress.config.js --headed --browser chrome",
+    "desktop-headless-chrome": "cypress run --config-file cypress.config.js --headless --browser chrome",
+    "desktop-headed-edge": "cypress run --config-file cypress.config.js --headed --browser edge",
+    "desktop-headless-edge": "cypress run --config-file cypress.config.js --headless --browser edge",
+
+    "mobile": "cypress run --config-file cypress.mobile.config.js",
+    "mobile-headed-chrome": "cypress run --config-file cypress.mobile.config.js --headed --browser chrome",
+    "mobile-headless-chrome": "cypress run --config-file cypress.mobile.config.js --headless --browser chrome",
+    "mobile-headed-edge": "cypress run --config-file cypress.mobile.config.js --headed --browser edge",
+    "mobile-headless-edge": "cypress run --config-file cypress.mobile.config.js --headless --browser edge"
+  },
+  "dependencies": {
+    "cypress": "^15.10.0"
+  }
+}
